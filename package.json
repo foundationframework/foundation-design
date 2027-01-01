@@ -96,7 +96,7 @@
     "stage": "E"
   },
   "scripts": {
-    "build": "node ../../tooling/workspace/build-package.mjs",
+    "build": "node scripts/build-package.mjs",
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
@@ -104,7 +104,8 @@
     "@ottili/foundation-contracts": "3.0.0-alpha.1"
   },
   "devDependencies": {
-    "typescript": "5.7.2"
+    "typescript": "5.7.2",
+    "@types/node": "22.10.2"
   },
   "publishConfig": {
     "access": "public"
