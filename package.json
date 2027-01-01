@@ -1,0 +1,116 @@
+{
+  "name": "@ottili/foundation-design",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation design system — semantic tokens, themes, component and pattern semantics, headless grid/board/chart models and the message catalogue (workstream E)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./tokens": {
+      "types": "./dist/tokens.d.ts",
+      "import": "./dist/tokens.js"
+    },
+    "./themes": {
+      "types": "./dist/themes.d.ts",
+      "import": "./dist/themes.js"
+    },
+    "./components": {
+      "types": "./dist/components.d.ts",
+      "import": "./dist/components.js"
+    },
+    "./states": {
+      "types": "./dist/states.d.ts",
+      "import": "./dist/states.js"
+    },
+    "./grid": {
+      "types": "./dist/grid.d.ts",
+      "import": "./dist/grid.js"
+    },
+    "./board": {
+      "types": "./dist/board.d.ts",
+      "import": "./dist/board.js"
+    },
+    "./chart": {
+      "types": "./dist/chart.d.ts",
+      "import": "./dist/chart.js"
+    },
+    "./messages": {
+      "types": "./dist/messages.d.ts",
+      "import": "./dist/messages.js"
+    },
+    "./customization": {
+      "types": "./dist/customization.d.ts",
+      "import": "./dist/customization.js"
+    },
+    "./transfer": {
+      "types": "./dist/transfer.d.ts",
+      "import": "./dist/transfer.js"
+    },
+    "./theme-profile": {
+      "types": "./dist/theme-profile.d.ts",
+      "import": "./dist/theme-profile.js"
+    },
+    "./theme-packs": {
+      "types": "./dist/theme-packs.d.ts",
+      "import": "./dist/theme-packs.js"
+    },
+    "./metadata": {
+      "types": "./dist/metadata.d.ts",
+      "import": "./dist/metadata.js"
+    },
+    "./tokens/layout": {
+      "types": "./dist/tokens/layout.d.ts",
+      "import": "./dist/tokens/layout.js"
+    },
+    "./tokens/forced-colours": {
+      "types": "./dist/tokens/forced-colours.d.ts",
+      "import": "./dist/tokens/forced-colours.js"
+    },
+    "./tokens/index": {
+      "types": "./dist/tokens/index.d.ts",
+      "import": "./dist/tokens/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "N",
+      "S",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "S",
+      "T"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "E"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/contracts-core": "3.0.0-alpha.1",
+    "@ottili/foundation-contracts": "3.0.0-alpha.1"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-design.git"
+  }
+}
