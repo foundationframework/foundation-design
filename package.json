@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-design",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation design system — semantic tokens, themes, component and pattern semantics, headless grid/board/chart models and the message catalogue (workstream E)",
   "license": "Apache-2.0",
   "type": "module",
@@ -100,8 +100,8 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/contracts-core": "3.0.0-alpha.1",
-    "@ottili/foundation-contracts": "3.0.0-alpha.1"
+    "@ottili/contracts-core": "3.0.0-alpha.2",
+    "@ottili/foundation-contracts": "3.0.0-alpha.2"
   },
   "devDependencies": {
     "typescript": "5.7.2",
